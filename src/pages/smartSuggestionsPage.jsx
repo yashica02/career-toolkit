@@ -31,7 +31,7 @@ export default function SmartSuggestionsPage() {
     try {
       const result = await getSmartSuggestions(resume, jobDescription)
       setSuggestions(result.suggestions)
-    } catch (error) {
+    } catch {
       // Error handling
     } finally {
       setIsLoading(false)

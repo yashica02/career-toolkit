@@ -35,7 +35,7 @@ export default function CoverLetterPage() {
     try {
       const result = await generateCoverLetter(resume, jobTitle, companyName, jobDescription, tone)
       setOutput(result.cover_letter)
-    } catch (error) {
+    } catch {
       clearError()
       // Error will show in ErrorBanner via validationError state
     } finally {

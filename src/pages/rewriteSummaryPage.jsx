@@ -32,7 +32,7 @@ export default function RewriteSummaryPage() {
     try {
       const result = await rewriteSummary(resume, jobDescription)
       setOutput(result.rewritten_summary)
-    } catch (error) {
+    } catch {
       // Error handling
     } finally {
       setIsLoading(false)
